@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User & Ticket Management</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="text.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">Logo</div>
+            <div class="header-links">
+                <a href="#">Home</a>
+                <a href="#">Tickets</a>
+                <a href="#">Contact Us</a>
+                <a href="#">About Us</a>
+                <button class="logout">Log Out</button>
+                <button class="account">Account_Name</button>
+            </div>
+        </header>
+
+        <aside class="sidebar">
+            <ul>
+                <li>Dashboard</li>
+                <li>User & Ticket Management</li>
+                <li>Reports</li>
+                <li>Student Details</li>
+                <li>Finance</li>
+                <li>Live Chat</li>
+            </ul>
+        </aside>
+
+        <main class="user-management">
+            <h1>Users & Ticket Management</h1>
+
+            <div class="search-section">
+                <input type="text" class="search-bar" placeholder="Search User">
+                <div class="filter-options">
+                    <label><input type="radio" name="search-filter"> ID</label>
+                    <label><input type="radio" name="search-filter"> Name</label>
+                    <label><input type="radio" name="search-filter"> Date</label>
+                    <label><input type="radio" name="search-filter"> Category</label>
+                </div>
+                <button class="add-user-btn">Add New User</button>
+            </div>
+
+            <div class="user-list">
+                <h2>User List</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Category</th>
+                            <th>Edit User</th>
+                            <th>Remove User</th>
+                            <th>Reset User Password</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+                        <tr>
+                            <td>Date 1</td>
+                            <td>Reg No 1</td>
+                            <td>User 1</td>
+                            <td>Type 1</td>
+                            <td><button class="action-btn edit">Edit</button></td>
+                            <td><button class="action-btn remove">Remove</button></td>
+                            <td><button class="action-btn reset">Reset Password</button></td>
+                        </tr>
+                        <tr>
+                            <td>Date 2</td>
+                            <td>Reg No 2</td>
+                            <td>User 2</td>
+                            <td>Type 1</td>
+                            <td><button class="action-btn edit">Edit</button></td>
+                            <td><button class="action-btn remove">Remove</button></td>
+                            <td><button class="action-btn reset">Reset Password</button></td>
+                        </tr>
+                        <tr>
+                            <td>Date 3</td>
+                            <td>Reg No 3</td>
+                            <td>User 3</td>
+                            <td>Type 1</td>
+                            <td><button class="action-btn edit">Edit</button></td>
+                            <td><button class="action-btn remove">Remove</button></td>
+                            <td><button class="action-btn reset">Reset Password</button></td>
+                        </tr>
+                        <tr>
+                            <td>Date 4</td>
+                            <td>Reg No 4</td>
+                            <td>User 4</td>
+                            <td>Type 2</td>
+                            <td><button class="action-btn edit">Edit</button></td>
+                            <td><button class="action-btn remove">Remove</button></td>
+                            <td><button class="action-btn reset">Reset Password</button></td>
+                        </tr>
+                        <tr>
+                            <td>Date 5</td>
+                            <td>Reg No 5</td>
+                            <td>User 5</td>
+                            <td>Type 2</td>
+                            <td><button class="action-btn edit">Edit</button></td>
+                            <td><button class="action-btn remove">Remove</button></td>
+                            <td><button class="action-btn reset">Reset Password</button></td>
+                        </tr>
+                        <tr>
+                            <td>Date 6</td>
+                            <td>Reg No 6</td>
+                            <td>User 6</td>
+                            <td>Type 3</td>
+                            <td><button class="action-btn edit">Edit</button></td>
+                            <td><button class="action-btn remove">Remove</button></td>
+                            <td><button class="action-btn reset">Reset Password</button></td>
+                        </tr>
+                        <tr>
+                            <td>Date 7</td>
+                            <td>Reg No 7</td>
+                            <td>User 7</td>
+                            <td>Type 3</td>
+                            <td><button class="action-btn edit">Edit</button></td>
+                            <td><button class="action-btn remove">Remove</button></td>
+                            <td><button class="action-btn reset">Reset Password</button></td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+
+            <button class="view-all-btn">View All</button>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 EverGreen University</p>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+        </div>
+    </footer>
+</body>
+</html>

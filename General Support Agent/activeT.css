@@ -1,0 +1,167 @@
+/* Reset and basic styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f9f9f9;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background-color: #3a7859;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 10px;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.sidebar .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.nav-links {
+    list-style: none;
+}
+
+.nav-links li {
+    margin-bottom: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1em;
+    padding: 10px;
+    display: block;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.nav-links a:hover {
+    background-color: #9fe3ab;
+}
+
+.nav-links .active {
+    background-color: #9fe3ab;
+}
+
+/* Header Section */
+.header {
+    background-color: #3a7859;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    width: calc(100% - 220px); /* To account for sidebar width */
+    margin-left: 220px;
+    top: 0;
+    position: fixed;
+}
+
+.navbar {
+    display: flex;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    padding: 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar a:hover {
+    background-color: #9fe3ab;
+    color: #2d6a4f;
+}
+
+/* Main Content Section */
+.main-section {
+    padding: 100px 20px 40px;
+    background-color: #eaf5eb;
+    width: calc(100% - 220px); /* To account for sidebar */
+    margin-left: 220px;
+    min-height: calc(100vh - 80px); /* To account for header and footer */
+}
+
+.content-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.section-title {
+    color: #3a7859;
+    margin-bottom: 20px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.ticket-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.ticket-card {
+    padding: 20px;
+    background-color: #ffffff;
+    border: 2px solid #9fe3ab;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.ticket-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.ticket-card h3 {
+    color: #3a7859;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.ticket-card p {
+    color: #333333;
+}
+
+/* Footer Section */
+.footer {
+    background-color: #3a7859;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    margin-left: 220px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    margin-left: 10px;
+    border-bottom: 1px solid white;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+.footer a:hover {
+    color: #9fe3ab;
+    border-bottom: 1px solid #9fe3ab;
+}

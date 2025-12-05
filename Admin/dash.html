@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Help Desk</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="dash.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">Logo</div>
+            <div class="header-links">
+                <a href="#">Home</a>
+                <a href="#">Tickets</a>
+                <a href="#">Contact Us</a>
+                <a href="#">About Us</a>
+                <button class="logout">Log Out</button>
+                <button class="account">Account_Name</button>
+            </div>
+        </header>
+
+        <aside class="sidebar">
+            <ul>
+                <li class="active">Dashboard</li>
+                <li>User & Ticket Management</li>
+                <li>Reports</li>
+                <li>Student Details</li>
+                <li>Finance</li>
+                <li>Live Chat</li>
+            </ul>
+        </aside>
+
+        <main class="dashboard">
+            <h1>Dashboard</h1>
+            <div class="ticket-stats">
+                <div class="ticket-box new-tickets">
+                    <h2>New Tickets</h2>
+                    <p>56</p>
+                    <a href="#">View details</a>
+                </div>
+                <div class="ticket-box replied-tickets">
+                    <h2>Replied Tickets</h2>
+                    <p>21</p>
+                    <a href="#">View details</a>
+                </div>
+                <div class="ticket-box closed-tickets">
+                    <h2>Closed Tickets</h2>
+                    <p>0</p>
+                    <a href="#">View details</a>
+                </div>
+                <div class="ticket-box in-progress-tickets">
+                    <h2>In Progress</h2>
+                    <p>4</p>
+                    <a href="#">View details</a>
+                </div>
+            </div>
+
+            <div class="recent-tickets">
+                <h2>Recent Tickets</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            
+                            <th><b>Date</th>
+                            <th><b>User</th>
+                            <th><b>Issue Category</th>
+                            <th><b>Status</th>
+                            <th><b>Actions</th>
+                            
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Date 1</td>
+                            <td>Reg No 1</td>
+                            <td>Issue 1</td>
+                            <td>In Progress</td>
+                            <td><button>View</button></td>
+                        </tr>
+                        <tr>
+                            <td>Date 2</td>
+                            <td>Reg No 2</td>
+                            <td>Issue 2</td>
+                            <td>New</td>
+                            <td><button>View</button></td>
+                        </tr>
+                        <tr>
+                            <td>Date 3</td>
+                            <td>Reg No 3</td>
+                            <td>Issue 3</td>
+                            <td>New</td>
+                            <td><button>View</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <button class="view-all">View All</button>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 EverGreen University</p>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+        </div>
+    </footer>
+</body>
+</html>

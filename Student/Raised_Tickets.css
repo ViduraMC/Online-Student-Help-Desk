@@ -1,0 +1,164 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f9fc;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #388e3c;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+header .logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+}
+
+header nav ul li {
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+header .account {
+    display: flex;
+    align-items: center;
+}
+
+header .logout-btn, header .account-btn {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-left: 10px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+header .settings-icon img {
+    width: 25px;
+    margin-left: 10px;
+}
+
+/* Main Layout */
+main {
+    display: flex;
+    padding: 40px;
+    justify-content: space-between;
+}
+
+.sidebar {
+    width: 15%;
+    background-color: #e3f2fd;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin-bottom: 20px;
+}
+
+.sidebar ul li a {
+    color: #388e3c;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.sidebar ul li a:hover, .sidebar ul li a.active {
+    color: #2e7d32;
+    font-weight: 600;
+}
+
+/* Tickets Section */
+.tickets-section {
+    background-color: white;
+    width: 80%;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.tickets-section h2 {
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* Ticket Table */
+.ticket-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 14px;
+}
+
+.ticket-table th, .ticket-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.ticket-table th {
+    background-color: #e0e0e0;
+    font-weight: 600;
+}
+
+.ticket-table td {
+    background-color: #fafafa;
+}
+
+/* Action Buttons */
+.view-btn, .reopen-btn {
+    background-color: #388e3c;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.view-btn:hover, .reopen-btn:hover {
+    background-color: #2e7d32;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: #aaa;
+    padding: 20px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.footer-links {
+    margin-top: 10px;
+}
+
+.footer-links a {
+    color: #aaa;
+    margin: 0 10px;
+    text-decoration: none;
+}

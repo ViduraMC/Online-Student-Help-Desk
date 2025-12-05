@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Helpdesk FAQ</title>
+  <link rel="stylesheet" href="faq.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+  <h1>FAQ - Student Helpdesk</h1>
+
+  <!-- FAQ Section -->
+  <div class="faq-section">
+    <div class="faq-question">How is this helpdesk helpful to you?</div>
+    <div class="faq-answer">The helpdesk is designed to assist students with academic and administrative issues in a timely manner.</div>
+
+    <div class="faq-question">What type of issues can I report to the helpdesk?</div>
+    <div class="faq-answer">You can report issues related to academics, finances, technical support, and general inquiries.</div>
+
+    <div class="faq-question">How quickly can I expect a response from the helpdesk?</div>
+    <div class="faq-answer">Most queries are addressed within 24 to 48 hours depending on the nature of the issue.</div>
+
+    <div class="faq-question">Can I track the status of my ticket?</div>
+    <div class="faq-answer">Yes, once you submit a ticket, you can track its status through your student dashboard.</div>
+
+    <div class="faq-question">What happens if my issue is not resolved in time?</div>
+    <div class="faq-answer">In case of delays, your query is escalated to higher authorities for quicker resolution.</div>
+  </div>
+
+  <!-- Feedback Panel -->
+  <div class="feedback-panel">
+    <h2>What Students Say</h2>
+    <div class="feedback-item">
+      <p>"The helpdesk really made my life easier by solving my technical issues within a day!"</p>
+      <p class="name">- Emily Brown</p>
+    </div>
+    <div class="feedback-item">
+      <p>"I was struggling with my course registration, but the helpdesk team was super helpful."</p>
+      <p class="name">- John Doe</p>
+    </div>
+    <div class="feedback-item">
+      <p>"I love how responsive the support is. They resolved my finance query really fast."</p>
+      <p class="name">- Sarah Lee</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  const faqQuestions = document.querySelectorAll('.faq-question');
+
+  faqQuestions.forEach((question) => {
+    question.addEventListener('click', () => {
+      const answer = question.nextElementSibling;
+      answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+    });
+  });
+</script>
+
+</body>
+</html>

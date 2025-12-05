@@ -1,0 +1,211 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #005f99; /* Blueish tone */
+    padding: 20px;
+    color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header .logo {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.header nav ul {
+    display: flex;
+    list-style: none;
+}
+
+.header nav ul li {
+    margin-left: 25px;
+}
+
+.header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: color 0.3s;
+}
+
+.header nav ul li a:hover {
+    color: #b3d9ff;
+}
+
+.header .account {
+    display: flex;
+    align-items: center;
+}
+
+.header .account .btn {
+    background-color: #ffffff;
+    color: #005f99;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    margin-right: 15px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.header .account .btn:hover {
+    background-color: #005f99;
+    color: white;
+    border: 2px solid #ffffff;
+}
+
+.header .account .account-name {
+    font-size: 1.1em;
+    color: #ffffff;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    background-color: #004080; /* Deep blueish tone */
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding-top: 60px;
+    color: white;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar .menu-item {
+    padding: 20px;
+    text-align: center;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.sidebar .menu-item:hover {
+    background-color: #005f99;
+}
+
+/* Main content */
+main {
+    margin-left: 240px;
+    padding: 30px;
+}
+
+.content {
+    background-color: #fff;
+    padding: 30px;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.statistics {
+    margin-bottom: 30px;
+}
+
+.statistics h2 {
+    color: #333;
+    font-size: 1.8em;
+    margin-bottom: 15px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+}
+
+.stat-item {
+    width: 30%;
+    background-color: #e0f0ff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.stat-item:hover {
+    transform: scale(1.05);
+}
+
+.articles h2 {
+    font-size: 1.6em;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+table th, table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+table th {
+    background-color: #004080;
+    color: white;
+    font-size: 1.1em;
+}
+
+.status {
+    padding: 8px 12px;
+    border-radius: 20px;
+}
+
+.status.popular {
+    background-color: #00c853;
+    color: white;
+}
+
+.status.trending {
+    background-color: #ffa000;
+    color: white;
+}
+
+.view-btn {
+    background-color: #005f99;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.view-btn:hover {
+    background-color: #003f6b;
+}
+
+/* Pending Articles */
+.pending-articles .article {
+    background-color: #f8f9fa;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-left: 5px solid #005f99;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.pending-articles h3 {
+    font-size: 1.4em;
+    margin-bottom:

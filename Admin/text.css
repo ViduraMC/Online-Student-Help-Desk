@@ -1,0 +1,210 @@
+/* Resetting margin, padding, and box-sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* General styling for the entire page */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    min-height: 100vh;
+}
+
+/* Header styles */
+header {
+    grid-column: 1 / -1;
+    background-color: #006400;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.header-links a {
+    margin-right: 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.logout, .account {
+    background-color: #32CD32;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.logout:hover, .account:hover {
+    background-color: #228B22;
+}
+
+/* Sidebar styles */
+.sidebar {
+    background-color: #2E8B57;
+    padding: 20px;
+    color: white;
+}
+
+.sidebar ul {
+    list-style-type: none;
+}
+
+.sidebar ul li {
+    padding: 15px 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.sidebar ul li:hover, .sidebar ul li.active {
+    background-color: #006400;
+}
+
+/* Main user management styles */
+.user-management {
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.user-management h1 {
+    font-weight: bold;
+    color: #006400;
+    margin-bottom: 20px;
+}
+
+.search-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.search-bar {
+    padding: 10px;
+    font-size: 1.1em;
+    width: 250px;
+    border: 2px solid #006400;
+    border-radius: 5px;
+    transition: border-color 0.3s ease;
+}
+
+.search-bar:focus {
+    border-color: #32CD32;
+    outline: none;
+}
+
+.filter-options label {
+    margin-right: 10px;
+    font-size: 0.9em;
+    color: #006400;
+    font-weight: 600;
+}
+
+.add-user-btn {
+    background-color: #32CD32;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.add-user-btn:hover {
+    background-color: #228B22;
+}
+
+/* Table and action buttons */
+.user-list {
+    background-color: #E0FFE0;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.user-list h2 {
+    font-weight: bold;
+    color: #006400;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead th {
+    background-color: #006400;
+    color: white;
+    padding: 10px;
+    font-weight: 600;
+}
+
+tbody td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.action-btn {
+    background-color: #32CD32;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.action-btn:hover {
+    background-color: #228B22;
+}
+
+.view-all-btn {
+    background-color: #32CD32;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.view-all-btn:hover {
+    background-color: #228B22;
+}
+
+/* Footer styling */
+footer {
+    grid-column: 1 / -1;
+    background-color: #006400;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}

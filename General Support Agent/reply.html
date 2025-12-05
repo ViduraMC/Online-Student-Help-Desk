@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reply | University Helpdesk</title>
+    <link rel="stylesheet" href="reply.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">University Helpdesk</div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="tickets.html">User & Ticket Management</a></li>
+            <li><a href="reports.html">Reports</a></li>
+            <li><a href="details.html">Student Details</a></li>
+            <li><a href="finance.html">Finance</a></li>
+            <li><a href="chat.html">Live Chat</a></li>
+        </ul>
+    </aside>
+
+    <!-- Header Section -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="contact.html" class="nav-link">Contact Us</a>
+            <a href="faq.html" class="nav-link">FAQ</a>
+            <a href="about.html" class="nav-link">About Us</a>
+        </nav>
+    </header>
+
+    <!-- Reply Section -->
+    <section class="reply-section">
+        <div class="form-container">
+            <h1>Reply to the Support Ticket</h1>
+            <form action="#" method="POST" enctype="multipart/form-data">
+                <div class="input-group">
+                    <label for="subject">Subject:</label>
+                    <input type="text" id="subject" name="subject" placeholder="Enter subject" required>
+                </div>
+                <div class="input-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+                <div class="input-group">
+                    <label for="it-number">IT No:</label>
+                    <input type="text" id="it-number" name="it-number" placeholder="Enter IT number" required>
+                </div>
+                <div class="input-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Enter your message" required></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="reply">Reply:</label>
+                    <textarea id="reply" name="reply" rows="4" placeholder="Support Agent reply for the Student..."></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="attachment">Attachments:</label>
+                    <input type="file" id="attachment" name="attachment">
+                </div>
+                <div class="button-group">
+                    <button type="button" class="btn upload-btn">Upload Attachment</button>
+                    <button type="submit" class="btn submit-btn">Submit</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <p>&copy; 2024 XXXXX University. All Rights Reserved. | <a href="privacy-policy.html" class="footer-link">Privacy Policy</a></p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,184 @@
+/*Table Student*/ 
+CREATE TABLE Student ( 
+    SID VARCHAR(50)  PRIMARY KEY, 
+    First_Name VARCHAR(50), 
+    Last_Name VARCHAR(50), 
+    DOB DATE, 
+); 
+ 
+/*Table Student Email*/ 
+CREATE TABLE Student_Email ( 
+     SID VARCHAR(50), 
+     Email VARCHAR(100), 
+     PRIMARY KEY (SID, Email), 
+     FOREIGN KEY (SID) REFERENCES Student(SID) 
+); 
+ 
+/*Table Student Phone No/ 
+CREATE TABLE Student_Phone_No ( 
+     SID VARCHAR(50), 
+     Phone_No VARCHAR(20), 
+     PRIMARY KEY (SID, Phone_No), 
+     FOREIGN KEY (SID) REFERENCES Student(SID) 
+); 
+ 
+ 
+Page 15 | 28 
+ 
+/*Table Faculty*/ 
+CREATE TABLE Faculty ( 
+    Faculty_ID VARCHAR(50)  PRIMARY KEY, 
+    Name VARCHAR(100), 
+    Department VARCHAR(100) 
+); 
+ 
+/*Table Support Agent*/ 
+CREATE TABLE Support_Agent ( 
+    Staff_ID VARCHAR(50)  PRIMARY KEY, 
+    First_Name VARCHAR(50), 
+    Last_Name VARCHAR(50), 
+); 
+ 
+/*Table Support Agent Email*/ 
+CREATE TABLE Support_Agent_Email ( 
+     Staff_ID VARCHAR(50), 
+     Email VARCHAR(100), 
+     PRIMARY KEY (Staff_ID, Email), 
+     FOREIGN KEY (Staff_ID) REFERENCES Support_Agent(Staff_ID) 
+); 
+/*Table Support Agent Phone Nol*/ 
+CREATE TABLE Support_Agent_Phone_No ( 
+     Staff_ID VARCHAR(50), 
+     Phone_No VARCHAR(100), 
+     PRIMARY KEY (Staff_ID, Phone_No), 
+     FOREIGN KEY (Staff_ID) REFERENCES Support_Agent(Staff_ID) 
+); 
+Page 16 | 28 
+ 
+/*Table Ticket*/ 
+CREATE TABLE Ticket ( 
+    Ticket_ID VARCHAR(50)  PRIMARY KEY, 
+    Created_Date DATE, 
+    Closed_Date DATE, 
+    Description TEXT, 
+    Response_Time TIME, 
+    Category_ID INT, 
+    FOREIGN KEY (Category_ID) REFERENCES Ticket_Category(Category_ID) 
+); 
+ 
+/*Table Ticket Category*/ 
+CREATE TABLE Ticket_Category ( 
+    Category_ID VARCHAR(50)  PRIMARY KEY, 
+    Priority_Level CHAR(1), 
+    Name VARCHAR(50), 
+); 
+ 
+/*Table Ticket History*/ 
+CREATE TABLE Ticket_History ( 
+    SID VARCHAR(20), 
+    TicketH_ID VARCHAR(50), 
+    Summary TEXT, 
+    Created_Date DATE, 
+    Closed_Date DATE, 
+    PRIMARY KEY (SID , TicketH_ID) 
+); 
+ 
+Page 17 | 28 
+ 
+/*Table Live Chat*/ 
+CREATE TABLE Live_Chat ( 
+    Chat_ID VARCHAR(50)  PRIMARY KEY, 
+    Ticket_ID INT, 
+    Date DATE, 
+    Summary TEXT, 
+    FOREIGN KEY (Ticket_ID) REFERENCES Ticket(Ticket_ID) 
+); 
+ 
+/*Table Content Creator*/ 
+CREATE TABLE Content_Creator ( 
+    Creator_ID VARCHAR(50)  PRIMARY KEY, 
+    First_Name VARCHAR(50), 
+    Last_Name VARCHAR(50), 
+); 
+ 
+/*Table Content Creator Email*/ 
+CREATE TABLE Content_Creator_Email ( 
+     Creator_ID VARCHAR(50), 
+     Email VARCHAR(100), 
+     PRIMARY KEY (Creator_ID, Email), 
+     FOREIGN KEY (Creator_ID) REFERENCES Content_Creator(Creator_ID) 
+); 
+ 
+ 
+ 
+ 
+ 
+Page 18 | 28 
+ 
+/*Table Content Creator Phone no*/ 
+CREATE TABLE Content_Creator_Phone_No ( 
+     Creator_ID VARCHAR(50), 
+     Phone_No VARCHAR(20), 
+     PRIMARY KEY (Creator_ID, Phone_No), 
+     FOREIGN KEY (Creator_ID) REFERENCES Content_Creator(Creator_ID) 
+); 
+ 
+/*Table Knowledge Base*/ 
+CREATE TABLE Knowledge_Base ( 
+    Article_ID VARCHAR(50)  PRIMARY KEY, 
+    Content TEXT, 
+    Created_Date DATE, 
+    Updated_Date DATE 
+); 
+ 
+/*Table Administrator*/ 
+CREATE TABLE Administrator ( 
+    Admin_ID VARCHAR(50)  PRIMARY KEY, 
+    First_Name VARCHAR(50), 
+    Last_Name VARCHAR(50), 
+ 
+); 
+ 
+ 
+ 
+ 
+ 
+Page 19 | 28 
+ 
+/*Table Admin Email*/ 
+CREATE TABLE Admin_Email ( 
+     Admin_ID VARCHAR(50), 
+     Email VARCHAR(100), 
+     PRIMARY KEY (Admin_ID, Email), 
+     FOREIGN KEY (Admin_ID) REFERENCES Administrator(Admin_ID) 
+); 
+ 
+/*Table Admin Phone no*/ 
+CREATE TABLE Admin_Phone_No ( 
+     Admin_ID VARCHAR(50), 
+     Phone_No VARCHAR(20), 
+     PRIMARY KEY (Admin_ID, Phone_No), 
+     FOREIGN KEY (Admin_ID) REFERENCES Administrator(Admin_ID) 
+); 
+ 
+/*Table Admin_Student_Support_agent_Content_creator*/ 
+  CREATE TABLE Admin_Student_Support_agent_Content_creator ( 
+     Admin_ID VARCHAR(50), 
+     Staff_ID VARCHAR(20), 
+     SID VARCHAR(50) , 
+     Creator_ID VARCHAR(50) , 
+     PRIMARY KEY (Admin_ID, Staff_ID , SID, Creator_ID), 
+     FOREIGN KEY (Admin_ID) REFERENCES Administrator(Admin_ID), 
+     FOREIGN KEY (Staff_ID) REFERENCES Support_Agent (Staff_ID), 
+     FOREIGN KEY (SID) REFERENCES Student (SID), 
+     FOREIGN KEY (Creator_ID) REFERENCES Content_Creator (Creator_ID), 
+); 
+Page 20 | 28 
+ 
+/*Student_Knowledgebase*/ 
+CREATE TABLE Student_Knowledgebase( 
+     SID VARCHAR(50) , 
+     Article_ID VARCHAR(50) , 
+     Count INT, 
+     PRIMARY KEY (SID, Article_ID), 
+     FOREIGN KEY (Article_ID) REFERENCES Knowledge Base (Article_ID),

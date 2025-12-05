@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Settings</title>
+    <link rel="stylesheet" href="Stu_Settings.css">
+</head>
+<body>
+    <div class="main-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo">
+                <img src="logo.png" alt="Logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Dashboard</a></li>
+                <li><a href="#">Tickets</a></li>
+                <li><a href="#">Help</a></li>
+                <li><a href="#" class="active">Settings</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <div class="content">
+            <header>
+                <div class="header-left">
+                    <h1>Student Help Desk</h1>
+                </div>
+                <div class="header-right">
+                    <input type="text" placeholder="Search..." class="search-box">
+                    <div class="account-settings">
+                        <button>Log Out</button>
+                        <button>Account_Name</button>
+                    </div>
+                </div>
+            </header>
+
+            <main>
+                <div class="settings">
+                    <!-- Change Password Section -->
+                    <section class="change-password">
+                        <h2>Change Password</h2>
+                        <form action="update_password.php" method="POST">
+                            <div class="form-group">
+                                <input type="password" placeholder="Current Password" required>
+                                <button type="submit">Save</button>
+                            </div>
+                            <div class="form-group">
+                                <input type="password" placeholder="New Password" required>
+                                <button type="submit">Save</button>
+                            </div>
+                            <div class="form-group">
+                                <input type="password" placeholder="Confirm New Password" required>
+                                <button type="submit">Save</button>
+                            </div>
+                            <label class="switch">
+                                <input type="checkbox">
+                                <span class="slider"></span>
+                                Enable Two-Factor Authentication
+                            </label>
+                        </form>
+                    </section>
+
+                    <!-- Notification Preferences -->
+                    <section class="notifications">
+                        <h2>Notification Preferences</h2>
+                        <label class="switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                            App Notifications
+                        </label>
+                        <label class="switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                            Email Notifications
+                        </label>
+                        <label class="switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                            SMS Notifications
+                        </label>
+                    </section>
+
+                    <!-- Privacy Settings -->
+                    <section class="privacy">
+                        <h2>Privacy Settings</h2>
+                        <label class="switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                            Share With Community
+                        </label>
+                        <label class="switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                            Share Moment Creation
+                        </label>
+                        <label class="switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                            Location Services
+                        </label>
+                    </section>
+
+                    <!-- Language and Accessibility -->
+                    <section class="language-accessibility">
+                        <h2>Language and Accessibility</h2>
+                        <select class="language-select">
+                            <option value="en">Select Language</option>
+                            <option value="fr">French</option>
+                            <option value="es">Spanish</option>
+                        </select>
+                        <label class="switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                            Voice Over
+                        </label>
+                        <label class="switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                            Closed Captions
+                        </label>
+                    </section>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+</html>

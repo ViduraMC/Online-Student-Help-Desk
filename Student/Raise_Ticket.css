@@ -1,0 +1,192 @@
+d.css
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f9fc;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #388e3c;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+header .logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+}
+
+header nav ul li {
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+header .account {
+    display: flex;
+    align-items: center;
+}
+
+header .logout-btn, header .account-btn {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-left: 10px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+header .settings-icon img {
+    width: 25px;
+    margin-left: 10px;
+}
+
+/* Main Layout */
+main {
+    display: flex;
+    padding: 40px;
+    justify-content: space-between;
+}
+
+.sidebar {
+    width: 15%;
+    background-color: #e3f2fd;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin-bottom: 20px;
+}
+
+.sidebar ul li a {
+    color: #388e3c;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.sidebar ul li a:hover, .sidebar ul li a.active {
+    color: #2e7d32;
+    font-weight: 600;
+}
+
+.ticket-form {
+    background-color: white;
+    width: 45%;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.ticket-form h2 {
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.ticket-form form input, .ticket-form form select, .ticket-form form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.ticket-form form select {
+    color: #888;
+}
+
+.ticket-form .upload-section {
+    margin-bottom: 20px;
+}
+
+.upload-btn {
+    background-color: #388e3c;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    display: inline-block;
+}
+
+.upload-btn:hover {
+    background-color: #2e7d32;
+}
+
+.submit-btn {
+    background-color: #388e3c;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.submit-btn:hover {
+    background-color: #2e7d32;
+}
+
+/* Image Placeholder */
+.image-placeholder {
+    background-color: #f1f1f1;
+    border-radius: 10px;
+    width: 40%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.placeholder-content {
+    width: 80%;
+    height: 80%;
+    background-color: #ddd;
+    border: 2px dashed #bbb;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: #aaa;
+    padding: 20px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.footer-links {
+    margin-top: 10px;
+}
+
+.footer-links a {
+    color: #aaa;
+    margin: 0 10px;
+    text-decoration: none;
+}

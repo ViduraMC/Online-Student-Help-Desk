@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Help Desk</title>
+    <link rel="stylesheet" href="Student_Settings.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Logo</div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Tickets</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">About Us</a></li>
+            </ul>
+        </nav>
+        <div class="account">
+            <button class="logout-btn">Log Out</button>
+            <button class="account-btn">Account_Name</button>
+            <div class="settings-icon">
+                <img src="settings-icon.png" alt="Settings">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="profile-settings">
+            <div class="form-container">
+                <h2>Change Password</h2>
+                <form>
+                    <label for="current-password">Current Password</label>
+                    <input type="password" id="current-password" name="current-password">
+                    <button class="hover-btn">Save</button>
+
+                    <label for="new-password">New Password</label>
+                    <input type="password" id="new-password" name="new-password">
+                    <button class="hover-btn">Save</button>
+
+                    <label for="confirm-password">Confirm New Password</label>
+                    <input type="password" id="confirm-password" name="confirm-password">
+                    <button class="hover-btn">Save</button>
+
+                    <div class="two-factor-auth">
+                        <label for="2fa">Enable Two-Factor Authentication</label>
+                        <input type="checkbox" id="2fa">
+                    </div>
+                </form>
+            </div>
+
+            <div class="profile-picture">
+                <h2>Change Profile Page:</h2>
+                <div class="image-placeholder" id="profile-pic">
+                    <p>Profile Image</p>
+                </div>
+                <input type="file" id="file-upload" style="display: none;">
+                <button class="hover-btn" id="upload-btn">Upload Picture</button>
+            </div>
+        </section>
+
+        <section class="preferences">
+            <h2>Notification Preferences</h2>
+            <div class="checkbox-container">
+                <label for="app-notifications">App Notifications</label>
+                <input type="checkbox" id="app-notifications">
+            </div>
+            <div class="checkbox-container">
+                <label for="email-notifications">Email Notifications</label>
+                <input type="checkbox" id="email-notifications">
+            </div>
+            <div class="checkbox-container">
+                <label for="sms-notifications">SMS Notifications</label>
+                <input type="checkbox" id="sms-notifications">
+            </div>
+        </section>
+
+        <section class="privacy">
+            <h2>Privacy Settings</h2>
+            <div class="checkbox-container">
+                <label for="share-community">Share with Community</label>
+                <input type="checkbox" id="share-community">
+            </div>
+            <div class="checkbox-container">
+                <label for="share-moment">Share Moment Creation</label>
+                <input type="checkbox" id="share-moment">
+            </div>
+            <div class="checkbox-container">
+                <label for="location-services">Location Services</label>
+                <input type="checkbox" id="location-services">
+            </div>
+        </section>
+
+        <section class="accessibility">
+            <h2>Language and Accessibility</h2>
+            <div class="lang-container">
+                <label for="language">Select Language</label>
+                <select id="language">
+                    <option value="en">English</option>
+                    <option value="es">Spanish</option>
+                </select>
+            </div>
+            <div class="checkbox-container">
+                <label for="voice-over">Voice Over</label>
+                <input type="checkbox" id="voice-over">
+            </div>
+            <div class="checkbox-container">
+                <label for="closed-captions">Closed Captions</label>
+                <input type="checkbox" id="closed-captions">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright 2024 XXXXX University</p>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+/* General styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f0f7f4;
+    color: #264653;
+}
+
+
+
+
+/* Sidebar styles */
+.sidebar {
+    width: 120px; /* Adjusted to 150px */
+    background-color: #0086b3; /* Changed color to #669900 */
+    padding: 20px;
+    color: white;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+
+.sidebar ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin: 20px 0;
+}
+
+.sidebar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.sidebar ul li a i {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.sidebar ul li a span {
+    font-size: 12px;
+    margin-top: 3px;
+    text-align: center;
+}
+
+.sidebar ul li a:hover {
+    background-color: #21867a;
+    padding: 10px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+
+
+/* Main content */
+.main-content {
+    margin-left: 150px; /* Adjusted according to the sidebar width */
+    padding: 30px;
+}
+
+.active-tickets, .recent-discussions {
+    margin-bottom: 30px;
+}
+
+.active-tickets h2, .recent-discussions h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #2a9d8f;
+}
+
+/* Card Styles */
+.ticket-card, .discussion-card {
+    background-color: #e9f5f1;
+    border: 1px solid #34c46e;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+    display: inline-block;
+    width: 48%;
+    vertical-align: top;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ticket-card:nth-child(odd), .discussion-card:nth-child(odd) {
+    margin-right: 4%;
+}
+
+.ticket-card p, .discussion-card p {
+    margin-bottom: 8px;
+}
+
+/* Hover Effects */
+.ticket-card:hover, .discussion-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+

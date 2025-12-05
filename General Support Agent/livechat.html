@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Help Desk</title>
+    <link rel="stylesheet" href="styles.css">
+   <!--<style>
+        /* CSS Section */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        header img {
+            width: 50px;
+            height: 50px;
+        }
+        header .logo span {
+            font-size: 24px;
+            margin-left: 10px;
+        }
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 20px;
+        }
+        nav ul li {
+            display: inline;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        .account-info {
+            display: flex;
+            gap: 10px;
+        }
+        .main-content {
+            padding: 20px;
+        }
+        .chat-box {
+            background-color: white;
+            border: 1px solid #ddd;
+            padding: 10px;
+            margin-top: 20px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .chat-log {
+            height: 400px;
+            overflow-y: scroll;
+            border: 1px solid #ccc;
+            padding: 10px;
+            background-color: #f9f9f9;
+        }
+        .message {
+            margin-bottom: 10px;
+            padding: 10px;
+            border-radius: 10px;
+            max-width: 70%;
+        }
+        .student {
+            background-color: #e1ffc7;
+            text-align: left;
+        }
+        .support {
+            background-color: #d9edf7;
+            text-align: right;
+            margin-left: auto;
+        }
+        .chat-input {
+            margin-top: 10px;
+            display: flex;
+        }
+        .chat-input input {
+            width: 80%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .chat-input button {
+            width: 20%;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .chat-input button:hover {
+            background-color: #45a049;
+        }
+        footer {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px;
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        footer .links {
+            display: flex;
+            gap: 20px;
+        }
+        footer .links a {
+            color: white;
+            text-decoration: none;
+        }
+    </style>-->
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="Logo">
+            <span>Online Help Desk</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">About Us</a></li>
+            </ul>
+        </nav>
+        <div class="account-info">
+            <span>Account Name</span>
+            <a href="#" style="color:white;">Log Out</a>
+        </div>
+    </header>
+
+    <!-- Main Content Section -->
+    <div class="main-content">
+        <h2>Welcome to the Online Help Desk</h2>
+        <p>Start your conversation with a support agent using the chat feature below.</p>
+
+        <!-- Chat Box Section -->
+        <div class="chat-box">
+            <div class="chat-log" id="chatLog">
+                <!-- Chat messages will be displayed here -->
+                <div class="message student">Student: Hi, I need help with my account.</div>
+                <div class="message support">Support Agent: Sure! What seems to be the issue?</div>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="chatMessage" placeholder="Type your message...">
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="logo">
+            <img src="logo.png" alt="Logo" style="width: 50px; height: 50px;">
+        </div>
+        <div class="links">
+            <a href="#">Terms and Conditions</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+    </footer>
+
+    <!-- JavaScript Section -->
+    <script>
+        let isStudentTurn = true; // Toggle between student and support agent
+
+        function sendMessage() {
+            let message = document.getElementById("chatMessage").value;
+
+            if (message.trim() !== "") {
+                let newMessage = document.createElement("div");
+                newMessage.classList.add("message");
+
+                if (isStudentTurn) {
+                    newMessage.classList.add("student");
+                    newMessage.textContent = "Student: " + message;
+                } else {
+                    newMessage.classList.add("support");
+                    newMessage.textContent = "Support Agent: " + message;
+                }
+
+                // Append the message to the chat log
+                document.getElementById("chatLog").appendChild(newMessage);
+
+                // Scroll to the bottom of the chat log
+                let chatLog = document.getElementById("chatLog");
+                chatLog.scrollTop = chatLog.scrollHeight;
+
+                // Clear the input field
+                document.getElementById("chatMessage").value = "";
+
+                // Toggle the role for the next message
+                isStudentTurn = !isStudentTurn;
+            }
+        }
+    </script>
+
+</body>
+</html>
